@@ -11,7 +11,7 @@ In order to run the code make sure you have all the python files and taxon files
 Then open your terminal and create an enviroment and access that enviroment using the following commands:
 
 <python3 -m venv venv.>
-<source venv./bin/activate        # Windows: venv.\Scripts\activate>
+<source venv./bin/activate>        # Windows: venv.\Scripts\activate
 
 Install dependencies using this line:
 
@@ -19,7 +19,7 @@ Install dependencies using this line:
 
 you might have to install or update pip, in that case use the following line then repeat the previous command:
 
-<pip install --upgrade pip>
+<python3 pip install --upgrade pip>
 
 ## Instructions
 ### Step 1: Build the database
